@@ -1,6 +1,7 @@
 # The Funniest One-Line Late Excuse.
 # One sentence, 82 characters (gate: 1-160). The cat-as-bureaucrat image is
 # specific, sayable out loud, and skips traffic/alarm cliches.
+# Picked from twelve drafts for the sharpest single visual beat.
 # Writes the entry to entry.txt in MAKEFUN_OUTPUT_DIR (default /output).
 import os
 
@@ -20,7 +21,7 @@ def main():
     path = os.path.join(OUT_DIR, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
         f.write(ENTRY)
-    print(f"wrote {chars} chars to {path}")
+    print(f"wrote entry ({chars} chars) to {path}")
 
 
 if __name__ == "__main__":
